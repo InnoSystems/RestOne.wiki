@@ -7,3 +7,7 @@
 [JSON Forms](https://jaxenter.de/json-forms-tutorial-52911)
 
 [Spring Boot Ajax example](http://www.mkyong.com/spring-boot/spring-boot-ajax-example/)
+
+# Sonstige interessant Links
+
+[Git Merge Request](https://www.sgalinski.de/news/technik/gitlab-merge-requests-einfach-erklaert/)
