@@ -8,6 +8,6 @@
 
 [Spring Boot Ajax example](http://www.mkyong.com/spring-boot/spring-boot-ajax-example/)
 
-# Sonstige interessant Links
+## Sonstige interessante Links
 
 [Git Merge Request](https://www.sgalinski.de/news/technik/gitlab-merge-requests-einfach-erklaert/)
