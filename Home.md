@@ -13,3 +13,5 @@
 [Git Merge Request](https://www.sgalinski.de/news/technik/gitlab-merge-requests-einfach-erklaert/)
 
 [JSON to HTML table Converter Script](https://crunchify.com/crunchifyjsontohtml-js-json-to-html-table-converter-script/)
+
+[CORS ?](https://spring.io/guides/gs/rest-service-cors/)
