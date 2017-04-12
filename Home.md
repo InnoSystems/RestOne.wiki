@@ -18,4 +18,4 @@
 
 [Groovy Introduction](http://www.vogella.com/tutorials/Groovy/article.html)
 
-[Instell Spock Framework](https://krzysztofgoralski.wordpress.com/2015/08/22/spock-guide-with-eclipse-gradle-groovy/comment-page-1/)
+[Install Spock Framework](https://krzysztofgoralski.wordpress.com/2015/08/22/spock-guide-with-eclipse-gradle-groovy/comment-page-1/)
