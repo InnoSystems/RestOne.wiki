@@ -15,3 +15,5 @@
 [JSON to HTML table Converter Script](https://crunchify.com/crunchifyjsontohtml-js-json-to-html-table-converter-script/)
 
 [CORS ?](https://spring.io/guides/gs/rest-service-cors/)
+
+[Groovy Introduction](http://www.vogella.com/tutorials/Groovy/article.html)
