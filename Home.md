@@ -8,6 +8,8 @@
 
 [Spring Boot Ajax example](http://www.mkyong.com/spring-boot/spring-boot-ajax-example/)
 
+[Spring Boot Overview](https://www.frank-rahn.de/spring-boot-webanwendung-die-ersten-schritte-tutorial/#applicationproperties)
+
 ## Sonstige interessante Links
 
 [Git Merge Request](https://www.sgalinski.de/news/technik/gitlab-merge-requests-einfach-erklaert/)
