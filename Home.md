@@ -21,3 +21,5 @@
 [Groovy Introduction](http://www.vogella.com/tutorials/Groovy/article.html)
 
 [Install Spock Framework](https://krzysztofgoralski.wordpress.com/2015/08/22/spock-guide-with-eclipse-gradle-groovy/comment-page-1/)
+
+[JHipster](https://jaxenter.de/mit-jhipster-4-loslegen-54104)
