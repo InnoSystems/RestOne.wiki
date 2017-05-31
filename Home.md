@@ -10,6 +10,13 @@
 
 [Spring Boot Overview](https://www.frank-rahn.de/spring-boot-webanwendung-die-ersten-schritte-tutorial/#applicationproperties)
 
+## GitHub
+[Git auf deutsch erklärt](http://de.gitready.com/)
+
+[Git for beginners: The definitive practical guide](https://stackoverflow.com/questions/315911/git-for-beginners-the-definitive-practical-guide)
+
+
+
 ## Sonstige interessante Links
 
 [Git Merge Request](https://www.sgalinski.de/news/technik/gitlab-merge-requests-einfach-erklaert/)
@@ -24,4 +31,3 @@
 
 [JHipster](https://jaxenter.de/mit-jhipster-4-loslegen-54104)
 
-[Git auf deutsch erklärt](http://de.gitready.com/)
