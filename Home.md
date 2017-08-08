@@ -31,3 +31,4 @@
 
 [JHipster](https://jaxenter.de/mit-jhipster-4-loslegen-54104)
 
+[Easy code review in Eclipse with class diagrams](http://www.objectaid.com/sequence-diagram)
