@@ -33,3 +33,7 @@
 [JHipster](https://jaxenter.de/mit-jhipster-4-loslegen-54104)
 
 [Easy code review in Eclipse with class diagrams](http://www.objectaid.com/sequence-diagram)
+
+## Docker
+[play with Docker](http://training.play-with-docker.com/)
+[Best practices for writing Dockerfiles](https://docs.docker.com/engine/userguide/eng-image/dockerfile_best-practices/#general-guidelines-and-recommendations)
